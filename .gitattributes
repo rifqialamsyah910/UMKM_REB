@@ -1,0 +1,2 @@
+gam/ve.mp4 filter=lfs diff=lfs merge=lfs -text
+gam/video[[:space:]]bebek.mp4 filter=lfs diff=lfs merge=lfs -text
